@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9cef9af8.css",
+    "main.js": "/static/js/main.d57b3951.js",
+    "static/media/nitLogo.png": "/static/media/nitLogo.100e443341a042e3e7aa.png",
+    "static/media/logo.png": "/static/media/logo.f535fcb42265f6617674.png",
+    "index.html": "/index.html",
+    "main.9cef9af8.css.map": "/static/css/main.9cef9af8.css.map",
+    "main.d57b3951.js.map": "/static/js/main.d57b3951.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9cef9af8.css",
+    "static/js/main.d57b3951.js"
+  ]
+}

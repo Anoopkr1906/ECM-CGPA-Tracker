@@ -11,7 +11,7 @@ function Header() {
         <div className="header-center">
           <h1 className="header-title">ECM CGPA Tracker</h1>
           <p className="header-subtitle">
-            Calculate your required SGPA to achieve your target CGPA
+            Calculate your required SGPA to achieve your target CGPA ..,, ANooz kumar Burnwal
           </p>
         </div>
       </div>
